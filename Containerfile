@@ -15,7 +15,8 @@ RUN conda install -y \
  r-islr \
  r-maptree \
  r-rocr  \
- r-tree 
+ r-tree \
+ r-tidyr
 
 # Install from CRAN to avoid R Downgrades
 RUN R -e "install.packages(c( 'hflights'), repos = 'https://cloud.r-project.org/', Ncpus = parallel::detectCores())"
